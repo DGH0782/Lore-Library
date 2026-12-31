@@ -1,8 +1,8 @@
-# Lore Archive
+# Lore Library
 
-**Lore Archive** is a modular, self-hosted knowledge archive for worldbuilding and lore-heavy projects. It is designed to keep project content readable by people and AI clients, while allowing optional modules to be enabled independently.
+**Lore Library** is a modular, self-hosted knowledge Library for worldbuilding and lore-heavy projects. It is designed to keep project content readable by people and AI clients, while allowing optional modules to be enabled independently.
 
-> V0.1 is an early foundation release. The lore archive, terminology, basic module registry, Markdown export and read-only MCP tools are implemented. Roadmaps, flowcharts and timetables are registered scaffolds; their editors are not implemented yet.
+> V0.1 is an early foundation release. The lore Library, terminology, basic module registry, Markdown export and read-only MCP tools are implemented. Roadmaps, flowcharts and timetables are registered scaffolds; their editors are not implemented yet.
 
 ## Features in V0.1
 
@@ -10,7 +10,7 @@
 - Full-text-like search across lore entries
 - Terminology glossary
 - Entry revision snapshots on update
-- Markdown archive export
+- Markdown Library export
 - JSON REST API
 - Read-only MCP tools: `search_lore`, `get_entry`, `list_lore_categories`, `get_terminology`
 - Module registry with enable/disable settings
@@ -20,13 +20,13 @@
 
 ```bash
 git clone https://github.com/DGH0782/Lore-Library.git
-cd lore-archive
+cd lore-Library
 docker compose up -d --build
 ```
 
 Open `http://YOUR-SERVER:3000`.
 
-The SQLite database is stored in the named Docker volume `lore_archive_data`, not in the container layer. Recreating the container does not remove this volume.
+The SQLite database is stored in the named Docker volume `lore_Library_data`, not in the container layer. Recreating the container does not remove this volume.
 
 To stop the application:
 
@@ -84,7 +84,7 @@ apps/
   server/       Express API, SQLite persistence and MCP endpoint
   web/          React interface
 modules/        Declarative module manifests
-  lore-archive/
+  lore-Library/
   terminology/
   status-tags/
   roadmaps/
@@ -97,7 +97,7 @@ Modules are kept separate from the core. The current module registry is declarat
 
 ## Data and backups
 
-The Docker named volume `lore_archive_data` contains `lore-archive.sqlite`. Back it up while the application is stopped, or use SQLite's online backup mechanism. Markdown export is useful for content portability but does not include every metadata field or revision snapshot.
+The Docker named volume `lore_Library_data` contains `lore-Library.sqlite`. Back it up while the application is stopped, or use SQLite's online backup mechanism. Markdown export is useful for content portability but does not include every metadata field or revision snapshot.
 
 ## License
 
