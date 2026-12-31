@@ -19,7 +19,7 @@
 ## Quick start: Docker
 
 ```bash
-git clone https://github.com/YOUR-ORG/lore-archive.git
+git clone https://github.com/DGH0782/Lore-Library.git
 cd lore-archive
 docker compose up -d --build
 ```
