@@ -2,7 +2,19 @@
 
 Lore Library is a self-hosted worldbuilding archive for humans and AI clients. The core stores projects, lore entries, relationships and revisions; optional modules add capabilities without duplicating the archive.
 
-## Start locally
+## Quick start
+
+Clone or download this repository and run the commands below from its root.
+
+### Docker Compose
+
+```sh
+docker compose up -d --build
+```
+
+Open [http://127.0.0.1:3001](http://127.0.0.1:3001) on the Docker host. No host Node.js installation is required. Data is stored in a named Docker volume. If you're upgrading an existing archive, [back it up before starting the new version](docs/installation.md#upgrading-from-v01).
+
+### Development with Node.js
 
 Use **Node.js 22** and npm 10 or later. SQLite uses a native dependency; other Node releases may require a native build toolchain.
 
@@ -11,16 +23,14 @@ npm ci
 npm run dev
 ```
 
-Open `http://localhost:5173`. Vite proxies REST and MCP to `http://127.0.0.1:3000`. To verify changes:
+Open [http://localhost:5173](http://localhost:5173). Vite proxies REST and MCP to `http://127.0.0.1:3000`. To verify changes:
 
 ```sh
 npm run build
 npm test
 ```
 
-Alternatively, `docker compose up -d --build` serves the app at `http://127.0.0.1:3001` using the `lore_archive_data` volume. See [Installation](docs/installation.md) for upgrades and backups.
-
-## What works now
+## Features
 
 - A project selector, project creation, and an editable brief for each project.
 - An Archive with Markdown entries, categories, statuses, tags, entry links, and revision snapshots. Entries can share an ID across different projects but not within the same project. Link editing and browsing revisions are API-only for now.
@@ -40,4 +50,12 @@ Use `/mcp` for project discovery and briefs, then `/mcp/{projectId}` for read-on
 
 ## Developing modules
 
-See the [architecture](docs/architecture.md) and [development guide](docs/development.md). The license is [MIT](LICENSE).
+See the [architecture](docs/architecture.md) and [development guide](docs/development.md).
+
+## AI disclosure
+
+AI tools were used in the development of Lore Library. The multi-project foundation and this README were developed with assistance from **GPT-6.2 sol**.
+
+## License
+
+[MIT](LICENSE).
