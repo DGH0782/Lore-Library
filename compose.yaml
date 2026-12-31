@@ -1,0 +1,18 @@
+services:
+  lore-archive:
+    build: .
+    container_name: lore-archive
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOST: 0.0.0.0
+      DATA_DIR: /app/data
+      MCP_ENABLED: "true"
+    volumes:
+      - lore_archive_data:/app/data
+
+volumes:
+  lore_archive_data:
