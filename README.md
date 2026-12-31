@@ -24,7 +24,7 @@ cd lore-Library
 docker compose up -d --build
 ```
 
-Open `http://YOUR-SERVER:3000`.
+Open `http://YOUR-SERVER:3001`.
 
 The SQLite database is stored in the named Docker volume `lore_Library_data`, not in the container layer. Recreating the container does not remove this volume.
 
@@ -49,7 +49,7 @@ npm install
 npm run dev
 ```
 
-The web development server runs on port 5173 and proxies `/api` and `/mcp` to the backend on port 3000.
+The web development server runs on port 5173 and proxies `/api` and `/mcp` to the backend on port 3001.
 
 ## AI / MCP access
 
