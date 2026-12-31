@@ -1,0 +1,1 @@
+{"id":"status-tags","name":"Status & Tags","version":"0.1.0","required":false,"dependencies":["lore-archive"],"status":"implemented","description":"Track entry maturity and apply reusable tags."}
